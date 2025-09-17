@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcommon.a CMakeFiles/common.dir/packet_utils.c.o CMakeFiles/common.dir/kafka_producer.c.o CMakeFiles/common.dir/kafka_consumer.c.o
+/usr/bin/ranlib libcommon.a

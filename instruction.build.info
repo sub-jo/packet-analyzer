@@ -1,0 +1,29 @@
+1- create systemd file contians configuration
+2- touch /etc/systemd/system/packet-capture.service
+3- vim /etc/systemd/system/packet-capture.service
+4- 
+## start->>EOF
+	[Unit]
+	Description=Packet Kafka Agent (C Microservice)
+	After=network.target
+
+	[Service]
+	Type=simple
+	ExecStart=/home/bigO/Pcap/packet-analyzer/start_capture_service.sh
+	Restart=on-failure
+	RestartSec=5
+	User=nobody
+	Environment=KAFKA_BROKER=localhost:9092
+	Environment=KAFKA_TOPIC=my-topic
+
+	[Install]
+	WantedBy=multi-user.target
+## end->>EOF
+
+5- Enable and start service
+#### commands
+	sudo systemctl daemon-reload
+	sudo systemctl enable packet-capture.service
+	sudo systemctl start packet-capture.service
+#### END
+

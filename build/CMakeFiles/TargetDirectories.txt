@@ -1,0 +1,8 @@
+/home/bigO/Pcap/packet-analyzer/build/CMakeFiles/edit_cache.dir
+/home/bigO/Pcap/packet-analyzer/build/CMakeFiles/rebuild_cache.dir
+/home/bigO/Pcap/packet-analyzer/build/common/CMakeFiles/common.dir
+/home/bigO/Pcap/packet-analyzer/build/common/CMakeFiles/edit_cache.dir
+/home/bigO/Pcap/packet-analyzer/build/common/CMakeFiles/rebuild_cache.dir
+/home/bigO/Pcap/packet-analyzer/build/capture_service/CMakeFiles/capture_service.dir
+/home/bigO/Pcap/packet-analyzer/build/capture_service/CMakeFiles/edit_cache.dir
+/home/bigO/Pcap/packet-analyzer/build/capture_service/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,13 @@
+CMake comile and run
+    cmake -S ~/Pcap/packet-analyzer/ -B ~/Pcap/packet-analyzer/build/
+    cmake --build ~/Pcap/packet-analyzer/build --config Release
+    ./build/capture_service/capture_service 
+
+systemd service
+   sudo systemctl daemon-reload
+      sudo systemctl enable packet-capture.service
+       sudo systemctl start packet-capture.service
+       sudo systemctl status packet-capture.service
+
+path= opt/packet-analyzer
+

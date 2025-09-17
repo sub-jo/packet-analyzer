@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/capture_service.dir/link.d CMakeFiles/capture_service.dir/main.c.o -o capture_service  -lpcap -lrdkafka ../common/libcommon.a -lrdkafka
